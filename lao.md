@@ -1,1 +1,2 @@
 version1:包含了一张git图片
+version2:创建了新的分支new
