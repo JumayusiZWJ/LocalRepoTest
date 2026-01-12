@@ -1,6 +1,1 @@
-版本1
-版本2
-版本3
- debug
-版本4
-zwj200085ZWJ@
+version1:包含了一张git图片
